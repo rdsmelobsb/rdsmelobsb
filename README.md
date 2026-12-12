@@ -3,7 +3,7 @@
 **Senior Data & Analytics Engineer | BI & Marketing Analytics** based in Brasília, Brazil.  
 I design and operate end-to-end data pipelines, semantic models, and automated analytics solutions that turn raw multi-channel data into reliable business decisions.
 
-[[https://img.shields.io/badge/LinkedIn-Rafael_Melo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/rafael-melo1106/)
+<a href="https://www.linkedin.com/in/rafael-melo1106/"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Melo-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 
 ### Core Stack
 - **Data Engineering & ETL:** Python, Pandas, SQL, REST APIs, Web Scraping, GitHub Actions
@@ -23,3 +23,4 @@ I design and operate end-to-end data pipelines, semantic models, and automated a
 - Analytics Engineering & Dimensional Modeling
 - Omnichannel Attribution & CRM Analytics
 - End-to-End Pipeline Automation & Data Quality
+
